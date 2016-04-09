@@ -5,7 +5,7 @@ https://git-scm.com/download/win
 
 Чтобы скачать себе репозиторий на компьютер, используется команда:
 
-git clone https://github.com/mex3/fizmat-v
+`git clone https://github.com/mex3/fizmat-v`
 
 
 
