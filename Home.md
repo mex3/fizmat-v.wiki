@@ -1,4 +1,4 @@
-## 
+#Инструкция по работе#
 
 Скачиваем git под Windows:
 https://git-scm.com/download/win
